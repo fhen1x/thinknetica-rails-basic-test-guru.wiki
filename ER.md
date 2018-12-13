@@ -1,1 +1,1 @@
-[ER (dropbox link)](https://www.dropbox.com/s/v6mhxqigwwknlrr/ER.jpg?dl=0)
+[ER (dropbox link)](https://www.dropbox.com/s/894s4bty0ti86mp/ER.jpg?dl=0)
